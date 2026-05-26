@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practise Questions</title>
+</head>
+<body>
+   <script>
+     
+    // Array Sum
+    function sumArr(arr){
+        let count=0;
+    for(let i=0;i<arr.length;i++){
+        count=count+arr[i];
+    }console.log(count);
+    }sumArr([15, 6, 10, 2]);
+   
+    //Reverse a String
+    function reverseString(str){
+        let count ="";
+        for(let i=str.length-1; i>=0;i--){
+            count=count+str[i];
+        }console.log(count);
+    }reverseString("GeeksForGeeks")
+    
+//Largest in Array
+function findLargest(arr){
+    let max = [];
+    for(let i=0;i<arr.length; i++){
+        if(arr[i]>max){
+            max=arr[i];
+        }
+    }console.log(max); 
+}findLargest([99, 5, 3, 100, 1])
+
+//Prime Number Check
+function  isPrime(num){
+  
+    for(let i=2;i<num; i++){
+        if(num%i===0){
+            return false;
+        }
+        return true;
+    }
+    }console.log(isPrime(8));
+
+    //FizzBuzz Sequence
+    function fizzBuzz(n){
+
+        for(let i=1; i<=n; i++){
+            if(i%15==0){
+                console.log("FizzBuzz");
+            }else if(i%5==0){
+                console.log("Buzz");
+            }else if(i%3==0){
+                console.log("Fizz");
+            }
+            else{
+            console.log(i);
+            }
+        }
+    }fizzBuzz(15)
+   </script> 
+</body>
+</html>
+
